@@ -1,0 +1,75 @@
+# ==================== Python ====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 缓存
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# ==================== 环境配置(敏感!) ====================
+.env
+.env.*
+!.env.example
+.venv/
+env/
+venv/
+
+# ==================== IDE ====================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ==================== 数据库(敏感!) ====================
+*.db
+*.sqlite
+*.db-journal
+*.db-wal
+*.db-shm
+
+# ==================== 日志(敏感!) ====================
+logs/
+!logs/.gitkeep
+
+# ==================== 数据文件(敏感!) ====================
+data/
+!data/.gitkeep
+exports/
+
+# ==================== 向量数据库(可重建) ====================
+knowledge/vector_db/*
+!knowledge/vector_db/.gitkeep
+
+# ==================== 运行时产物 ====================
+.server.pid
+.frontend.pid
+*.pid
+*.lock
+
+# ==================== 前端 ====================
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+frontend/.DS_Store
+
+# ==================== 备份文件 ====================
+*.bak
+*.old
+*.backup
+*.orig
+*.tmp
+*~
+
+# ==================== Python 虚拟环境包管理器 ====================
+Pipfile
+Pipfile.lock
+poetry.lock
